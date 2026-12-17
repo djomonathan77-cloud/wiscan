@@ -39,7 +39,11 @@ def main() :
 	
 	logo()
 					
+<<<<<<< HEAD
 	parse = argparse.ArgumentParser(description = f"WiScan (WIFI-SCANNER) est un scanner reseau permettant de decouvrir les hotes actifs sur un reseau. Actuellement en version v1.5,cette version permet desormais de decouvrir les IP locales, les MAC de chaque hôtes actifs et leurs OS.")
+=======
+	parse = argparse.ArgumentParser(description = f"WiScan (WIFI-SCANNER) est un scanner reseau permettant de decouvrir les hotes actifs sur un reseau. Actuellement en version [bold red]v1.5[/],cette version permet desormais de decouvrir les IP locales, les MAC de chaque hôtes actifs et leurs OS.")
+>>>>>>> 6f79456166bf744968221297d55de6e670484c0c
 
 	parse.add_argument("-r","--reseau",help="Le reseau a scanner" , required = True , type=str)
 
